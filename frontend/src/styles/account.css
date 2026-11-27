@@ -1,0 +1,44 @@
+/* Accounts and saved history ("My analyses"). Kept separate from app.css so it can be added or removed on its own. */
+.acct-form { display: flex; flex-direction: column; gap: 16px; }
+.acct-switch { text-align: center; }
+
+/* flow header */
+.acct-head { display: flex; align-items: center; gap: 8px; }
+.acct-avatar { width: 30px; height: 30px; border-radius: 999px; background: linear-gradient(135deg, var(--accent) 0%, var(--violet) 100%); color: #fff; font-weight: 700; font-size: 13px; display: inline-flex; align-items: center; justify-content: center; flex: none; }
+.acct-name { font-weight: 600; color: var(--ink); max-width: 140px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* workspace sidebar */
+.acct-side { display: grid; grid-template-columns: auto 1fr; align-items: center; column-gap: 10px; row-gap: 2px; padding: 10px 12px; border-radius: var(--r-m); background: var(--side-2); border: 1px solid var(--side-line); }
+.acct-side .acct-name { color: #fff; max-width: none; }
+.acct-side .acct-side-btn { grid-column: 1 / -1; }
+.foot-btn.acct-side-btn:hover { color: #fff; }
+
+/* home page, signed in */
+.acct-welcome { margin-top: 14px; font-size: 15px; color: var(--muted); }
+.acct-welcome b { color: var(--ink); }
+
+/* My analyses page */
+.acct-page { width: 100%; max-width: 1040px; }
+.acct-title { font-size: 38px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.1; }
+.acct-lede { color: var(--muted); margin-top: 8px; font-size: 16px; }
+.acct-list { list-style: none; margin: 28px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+.acct-item { background: var(--sheet); border: 1px solid var(--rule); border-radius: var(--r-m); box-shadow: var(--shadow-1); padding: 18px; display: flex; flex-direction: column; gap: 14px; transition: border-color var(--t), box-shadow var(--t); }
+.acct-item:hover { border-color: var(--accent-line); box-shadow: var(--shadow-2); }
+.acct-item-head { display: flex; flex-direction: column; gap: 2px; }
+.acct-file { display: inline-flex; align-items: center; gap: 8px; font-weight: 650; color: var(--ink); overflow-wrap: anywhere; }
+.acct-file svg { color: var(--accent); flex: none; }
+.acct-careers { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.acct-careers li { display: flex; align-items: center; gap: 10px; font-size: 14px; color: var(--ink2); }
+.acct-rank { width: 22px; height: 22px; border-radius: 7px; background: var(--accent-wash); color: var(--accent-ink); font-size: 12px; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; flex: none; }
+.acct-careers li:first-child .acct-rank { background: var(--accent); color: #fff; }
+.acct-careers li:first-child { font-weight: 650; color: var(--ink); }
+.acct-score { font-size: 12.5px; font-weight: 650; color: var(--ev); white-space: nowrap; }
+.acct-meta { display: flex; gap: 6px; flex-wrap: wrap; }
+.acct-meta .tag { gap: 4px; font-size: 12px; min-height: 24px; }
+.acct-acts { display: flex; align-items: center; gap: 8px; justify-content: flex-end; margin-top: auto; padding-top: 12px; border-top: 1px solid var(--rule2); }
+
+@media (max-width: 720px) {
+  .acct-head .acct-name { display: none; }
+  .acct-title { font-size: 30px; }
+  .acct-list { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,58 @@
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Models and datasets
+models/
+data/
+ResumeAtlas_Import/
+*.pth
+*.pt
+*.safetensors
+*.onnx
+*.npz
+*.pkl
+*.joblib
+
+# User privacy
+userdata/
+*.db
+*.sqlite
+*.sqlite3
+
+# Backups
+_backups/
+.rollback*/
+frontend_old/
+frontend_old*/
+handoff/
+
+# Generated files
+dist/
+run/
+*.log
+*.zip
+
+# Research and evaluation artifacts
+research_output/
+evaluation/
+CareerAI_Frontend_Reference/
+# Additional private files and report packages
+*.csv
+*.xlsx
+*.parquet
+*.bak
+*.db-*
+*.sqlite-*
+coverage/
+debug.log*.tsbuildinfo

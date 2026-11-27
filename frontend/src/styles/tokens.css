@@ -1,0 +1,62 @@
+/* CareerAI design tokens - "Sapphire".
+   Cool off-white canvas, white surfaces, deep navy sidebar, one sapphire brand colour.
+   Status colours are muted and always paired with an icon and a label:
+   emerald = shown in resume, amber = not confirmed, slate = not found.
+   Rose is reserved for real errors (REJECT, server unreachable). */
+:root {
+  --paper: #f4f6fb;
+  --sheet: #ffffff;
+  --ink: #0f172a;
+  --ink2: #334155;
+  --muted: #475569;
+  --faint: #64748b;
+  --rule: #e2e8f0;
+  --rule2: #edf1f7;
+  --hover: #f6f8fc;
+
+  --accent: #1d4ed8;
+  --accent-hover: #1e40af;
+  --accent-ink: #1e3a8a;
+  --accent-wash: #eef3ff;
+  --accent-line: #c7d6fe;
+  --accent-soft: #93b4fd;
+
+  --hero-a: #0b1a46;
+  --hero-b: #1d3fb8;
+
+  --side: #0b1324;
+  --side-2: #131d33;
+  --side-ink: #e2e8f0;
+  --side-muted: #94a3b8;
+  --side-line: #1f2a44;
+
+  --ev: #047857;
+  --ev-bg: #ecfdf5;
+  --ev-line: #a7f3d0;
+  --nc: #b45309;
+  --nc-bg: #fffbeb;
+  --nc-line: #fde68a;
+  --nf: #475569;
+  --nf-bg: #f1f5f9;
+  --nf-line: #cbd5e1;
+  --err: #be123c;
+  --err-bg: #fff1f2;
+  --err-line: #fecdd3;
+  --violet: #6d28d9;
+  --violet-bg: #f5f3ff;
+  --sky: #0369a1;
+  --sky-bg: #f0f9ff;
+
+  --serif: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  --r-s: 8px;
+  --r-m: 12px;
+  --r-l: 16px;
+  --shadow-1: 0 1px 2px rgba(15, 23, 42, 0.05), 0 1px 3px rgba(15, 23, 42, 0.04);
+  --shadow-2: 0 4px 16px rgba(15, 23, 42, 0.06), 0 1px 3px rgba(15, 23, 42, 0.05);
+  --shadow-pop: 0 24px 64px rgba(15, 23, 42, 0.22), 0 0 0 1px rgba(15, 23, 42, 0.06);
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --t: 180ms;
+  --focus: 0 0 0 3px rgba(29, 78, 216, 0.25);
+}

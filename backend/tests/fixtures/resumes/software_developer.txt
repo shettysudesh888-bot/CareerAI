@@ -1,0 +1,26 @@
+Arjun Mehta
+Pune, India | arjun.mehta@example.com | +91 98765 43210
+
+PROFESSIONAL SUMMARY
+Backend software engineer with 4 years of experience building web services and data pipelines.
+
+EXPERIENCE
+Software Engineer, Brightline Payments (2022 - Present)
+- Responsible for developing REST APIs in Python and Java for the payments platform
+- Designed PostgreSQL schemas and wrote SQL queries for reporting services
+- Built automated unit and integration tests, raising coverage from 55% to 85%
+- Deployed services on AWS using Docker and Kubernetes
+- Reviewed pull requests and mentored two junior developers
+
+Junior Developer, Kestrel Systems (2021 - 2022)
+- Worked on bug fixes for the customer portal written in JavaScript
+- I wrote scripts to automate nightly data exports
+
+EDUCATION
+B.Tech in Computer Science, Westmark Institute of Technology, 2021
+
+SKILLS
+Python, Java, JavaScript, SQL, PostgreSQL, Git, Docker, Kubernetes, AWS, REST APIs
+
+PROJECTS
+Expense Tracker - a web app with user accounts and monthly spending charts built with Flask
